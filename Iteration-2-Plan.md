@@ -7,4 +7,7 @@ Improve navigation, appearance of voting results page and adding end date to pol
 3. Visitors can back to list polls.
 
 ## Evaluation Criteria
-
+1. Website can run, display a list of polls.
+2. Can Vote available polls.
+3. All unit test pass.
+4. Commit to master branch
