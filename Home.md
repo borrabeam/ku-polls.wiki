@@ -2,5 +2,6 @@
 
 [Vision Statement](Vision-Statement)
 
-[Iteration 1 plan](Iteration-1)
+[Iteration 1 Plan](Iteration-1)
 
+[Iteration 2 Plan](Iteration-2)
