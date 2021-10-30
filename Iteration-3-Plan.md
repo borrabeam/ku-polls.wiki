@@ -9,3 +9,4 @@ Add authentication and user can vote only one choice for each poll.
 5. If a user selects a poll that he has previously voted, the choice displays his previous vote.
 
 ## Acceptance Criteria
+1. Website can run
